@@ -1,11 +1,14 @@
 ## Documentation des efforts de travail sur la commande publique et le format OCDS
 
-We are prototyping an OCDS mapping with some existing data coming from a procurement system we had access to, available in .csv and .json. 
+We are prototyping an OCDS mapping with some existing data coming from a procurement system we had access to, available in `.csv` and `.json`. 
 
 We're trying to map the following fields. 
 We didn't find match for all the available fields and would need guidance.
+We used guidance from [this existing matching table](https://github.com/etalab/format-commande-publique/wiki/Comparaison-entre-OCDS-et-DECP) with French standard. 
+In the data corpus we're using is going beyond the regular standard. 
 
-| Existing fields to map                                                                      | Matching OCDS field                                                          | Description and comments                                                                                                                                                  |
+
+| Existing fields to map (in French)                                                                      | Matching OCDS field                                                          | Description and comments                                                                                                                                                  |
 |----------------------------------------------------------------------------------|----------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Numéro du marché                                                                 | `ocid`                                                                 | Une fois le préfixe Open Contracting ajouté à l'identifiant de marché, il devient un "ocid".                                                                  |
 | Nom de l'acheteur ou du mandataire en cas de groupement                          | `parties.identifier.legalName`  / `buyer.name`     `parties.identifier.id` |                                                                                                                                                               |
