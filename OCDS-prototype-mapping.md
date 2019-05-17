@@ -5,17 +5,18 @@
 In France, the regulatory obligations related to publishing public procurement data as open data, is effective from October 2018, and defines for all public buyers (local governments, central administration, public hospitals, etc.) that are engaging a procurement process for an amount superior to EUR 25.000. 
 
 However, the data involved in the publishing process is limited to the **award/contract** phase. 
-The data scheme is [defined by decree](https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000037282994&dateTexte=&categorieLien=id) 
+The data scheme is [defined by decree](https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000037282994&dateTexte=&categorieLien=id), which also stipulates that the data should be published on each buyer's webpage in `.csv` and `.json` format. (_which doesn't make it super easy to then converge all data at the same place_.)
 
-## Documentation des efforts de travail sur la commande publique et le format OCDS
+> The data required to be compliant with the regulatory obligation is call in French "Données Essentielles" (_Essential Data_), or, in administrative language, is known by its acronym: **DECP**.  
 
-We are prototyping an OCDS mapping with some existing data coming from a procurement system we had access to, available in `.csv` and `.json`. 
+### Law is code
 
-We're trying to map the following fields. 
-We didn't find match for all the available fields and would need guidance.
-We used guidance from [this existing matching table](https://github.com/etalab/format-commande-publique/wiki/Comparaison-entre-OCDS-et-DECP) with French standard. 
-The data corpus we're using is going beyond the regular standard. 
+The objective of this project is to be able to map the French regulatory format towards OCDS. 
+The below table shows the necessary fields to be published by the buyer. 
+The fields that are required by the regulation are mentioned by a "DECP" column. 
+The data corpus we're using to test the prototype is going beyond the regular standard so the table contains additional fields that are interesting to map. 
 
+### Data schema
 
 | Existing fields to map (in French)                                                                      | Matching OCDS field                                                          | Description and comments                                                                                                                                                  |
 |----------------------------------------------------------------------------------|----------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|
