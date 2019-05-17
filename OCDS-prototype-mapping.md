@@ -1,3 +1,12 @@
+## Data source is corresponding to the award & contract phase only
+
+### Context
+
+In France, the regulatory obligations related to publishing public procurement data as open data, is effective from October 2018, and defines for all public buyers (local governments, central administration, public hospitals, etc.) that are engaging a procurement process for an amount superior to EUR 25.000. 
+
+However, the data involved in the publishing process is limited to the **award/contract** phase. 
+The data scheme is [defined by decree](https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000037282994&dateTexte=&categorieLien=id) 
+
 ## Documentation des efforts de travail sur la commande publique et le format OCDS
 
 We are prototyping an OCDS mapping with some existing data coming from a procurement system we had access to, available in `.csv` and `.json`. 
