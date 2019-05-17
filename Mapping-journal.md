@@ -3,7 +3,7 @@ So we have compiled them below :
 
 ## Mapping report
 
-Better to use the "**FR-RCS**" ([Trade and Companies Register](http://org-id.guide/list/FR-RCS)) schéma rather than "**FR-INSEE**" who is depreciated, see [http://org-id.guide](http://org-id.guide/list/FR-INSEE).
+* Better to use the "**FR-RCS**" ([Trade and Companies Register](http://org-id.guide/list/FR-RCS)) schéma rather than "**FR-INSEE**" who is depreciated, see [http://org-id.guide](http://org-id.guide/list/FR-INSEE).
 
 #### Missing information to complete mapping
 * **Procedure** 
