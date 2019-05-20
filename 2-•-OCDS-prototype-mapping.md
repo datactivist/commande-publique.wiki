@@ -14,7 +14,7 @@ The data scheme is [defined by decree](https://www.legifrance.gouv.fr/affichText
 The objective of this project is to be able to map the French regulatory format towards OCDS. 
 The below table shows the necessary fields to be published by the buyer. 
 The fields that are required by the regulation are mentioned by a "DECP" column. 
-The data corpus we're using to test the prototype is going beyond the regular standard so the table contains additional fields that are interesting to map. 
+The data corpus we're using to test the prototype is going beyond the regular standard so the table contains additional fields that could be interesting to map. 
 
 ### Data schema
 
