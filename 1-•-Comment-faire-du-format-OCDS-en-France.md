@@ -67,3 +67,30 @@ Champs disponibles :
   * "`libelleCommuneEtrangerEtablissement`": "string",
   * "`codePaysEtrangerEtablissement`": "string",
   * "`libellePaysEtrangerEtablissement`": "string"
+
+| releases.awards                  |                                                              |
+| -------------------------------- | ------------------------------------------------------------ |
+| id                               | **`ndegdu_marche_ac`**                                       |
+| title                            | Pas de titre disponible dans les données essentielles        |
+| description                      | **`intitule_objet_du_marche_et_du_lot`**                     |
+| status                           | Le marché est attribué, le statut d'attribution selon OCDS sera dans le cas des Données Essentielles, toujours **`active`** |
+| date                             | YYYY-MM-DD + Thh:mm:ssZ  **`date_de_notification`**          |
+| value.amount                     | **`montant_total_du_marche_public_reconduction_comprise`**   |
+| value.currency                   | EUR                                                          |
+| suppliers.id                     | FR-RCS + N° SIRENE                                           |
+| suppliers.name                   | **`titulaire`**                                              |
+| items.id                         | ??? Aucune idée                                              |
+| items.description                | On remet **`intitule_objet_du_marche_et_du_lot`** ?          |
+| items.classification.scheme      | Toujours le **`CPV`**                                        |
+| items.classification.id          | **`code CPV`**                                               |
+| items.classification.description | Description du lot si lot ?                                  |
+| items.quantity                   | Applicable ?                                                 |
+| items.unit.id                    | Applicable ?                                                 |
+| items.unit.name                  | Applicable ?                                                 |
+| items.unit.scheme                | **-**                                                        |
+| items.unit.uri                   | **-**                                                        |
+| items.value.amount               | **-**                                                        |
+| items.value.currency             | **-**                                                        |
+| contractPeriod.startDate         | **`date_de_signature`** au format YYYY-MM-DDThh:mm:ssZ       |
+| contractPeriod.endDate           | **`date_de_signature`** + nombre de mois ?                   |
+| Documents                        | Il y a-t-il des **documents** produits notifiants l'attribution du marché ? |
