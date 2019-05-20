@@ -21,5 +21,35 @@ Pour la France, prendre le n° de SIREN de l'éditeur
 Dans le cas des **Données Essentielles**, il s'agit de la **phase d'attribution**. 
 La phase d'attribution est définie par le standard OCDS par `Award`. 
 
+| Header        |                                                              |
+| ------------- | ------------------------------------------------------------ |
+| uri           | "github" for sample data, but the URL of the data when on a platform |
+| version       | Always "1.1", until upgrade to a later version               |
+| publisher     | Publisher name                                               |
+| publishedDate | Date and time when the data was published                    |
+| extensions    | None                                                         |
+
+| releases       |                                                         |
+| -------------- | ------------------------------------------------------- |
+| ocid           | Concatenation of OCID prefix and **`ndegdu_marche_ac`** |
+| id             | `ndegdu_marche_ac`                                      |
+| date           | YYYY-MM-DD + Thh:mm:ssZ  **`date_de_notification`**     |
+| tag            | **!! Super important** :  always "`award`"              |
+| initiationType | Always "tender"                                         |
+
+| releases.parties      |                                                              |
+| --------------------- | ------------------------------------------------------------ |
+| name                  | Nom de l'acheteur                                            |
+| id                    | **FR-RCS + SIREN**                                           |
+| identifier.scheme     | **FR-RCS**                                                   |
+| identifier.id         | SIREN                                                        |
+| identifier.legalName  | **`nom_de_l_acheteur_ou_du_mandataire_en_cas_de_groupement`** |
+| address.streetAddress | Adresse de l'acheteur (pas dans les DECP) Trouvable par exemple dans les  coordonnées de l’annuaire des profils d’acheteurs déposés par les éditeurs sur Data.gouv (colonne `coordonnnees`) |
+| address.postalCode    | _Idem : voir les `coordonnées` de l’annuaire des profils d’acheteurs_ |
+| address.locality      | _Idem : voir les `coordonnées` de l’annuaire des profils d’acheteurs_ |
+| address.countryName   | Toujours : `France`                                          |
+| contactPoint.url      | URL du site web de l'acheteur (pas le profil d'acheteur)     |
+| roles                 | buyer                                                        |
+
 
 
