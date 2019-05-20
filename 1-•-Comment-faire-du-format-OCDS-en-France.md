@@ -23,7 +23,7 @@ La phase d'attribution est définie par le standard OCDS par `Award`.
 
 | Header        |                                                              |
 | ------------- | ------------------------------------------------------------ |
-| uri           | "github" for sample data, but the URL of the data when on a platform |
+| uri           | "github" pour les sample data, mais à mettre l'url des données dès qu'elles sont sur un portail |
 | version       | Always "1.1", until upgrade to a later version               |
 | publisher     | Publisher name                                               |
 | publishedDate | Date and time when the data was published                    |
@@ -52,4 +52,18 @@ La phase d'attribution est définie par le standard OCDS par `Award`.
 | roles                 | buyer                                                        |
 
 
+> Pourquoi ne pas utiliser l'API Sirene pour insérer des informations sur l'identité et les coordonnées des acheteurs et des parties ? 
+Champs disponibles : 
 
+* "`denominationUniteLegale`": "string",
+* "`activitePrincipaleUniteLegale`": "string",
+* "`adresseEtablissement`"
+* "`complementAdresseEtablissement`": "string",
+  * "`numeroVoieEtablissement`": "string",
+  * "`typeVoieEtablissement`": "string",
+  * "`libelleVoieEtablissement`": "string",
+  * "`codePostalEtablissement`": "string",
+  * "`libelleCommuneEtablissement`": "string",
+  * "`libelleCommuneEtrangerEtablissement`": "string",
+  * "`codePaysEtrangerEtablissement`": "string",
+  * "`libellePaysEtrangerEtablissement`": "string"
