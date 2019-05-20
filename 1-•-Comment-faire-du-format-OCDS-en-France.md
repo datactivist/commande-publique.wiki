@@ -21,7 +21,9 @@ Pour la France, prendre le n° de SIREN de l'éditeur
 Dans le cas des **Données Essentielles**, il s'agit de la **phase d'attribution**. 
 La phase d'attribution est définie par le standard OCDS par `Award`. 
 
-### Construction du fichier OCDS
+## Construction du fichier OCDS
+
+### Header
 
 | Header        |                                                              |
 | ------------- | ------------------------------------------------------------ |
@@ -31,6 +33,8 @@ La phase d'attribution est définie par le standard OCDS par `Award`.
 | publishedDate | Date and time when the data was published                    |
 | extensions    | None                                                         |
 
+### Releases
+
 | releases       |                                                         |
 | -------------- | ------------------------------------------------------- |
 | ocid           | Concatenation of OCID prefix and **`ndegdu_marche_ac`** |
@@ -38,6 +42,8 @@ La phase d'attribution est définie par le standard OCDS par `Award`.
 | date           | YYYY-MM-DD + Thh:mm:ssZ  **`date_de_notification`**     |
 | tag            | **!! Super important** :  always "`award`"              |
 | initiationType | Always "tender"                                         |
+
+### Parties
 
 | releases.parties      |                                                              |
 | --------------------- | ------------------------------------------------------------ |
@@ -69,6 +75,8 @@ Champs disponibles :
   * "`libelleCommuneEtrangerEtablissement`": "string",
   * "`codePaysEtrangerEtablissement`": "string",
   * "`libellePaysEtrangerEtablissement`": "string"
+
+### Awards
 
 | releases.awards                  |                                                              |
 | -------------------------------- | ------------------------------------------------------------ |
