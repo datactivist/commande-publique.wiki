@@ -21,6 +21,8 @@ Pour la France, prendre le n° de SIREN de l'éditeur
 Dans le cas des **Données Essentielles**, il s'agit de la **phase d'attribution**. 
 La phase d'attribution est définie par le standard OCDS par `Award`. 
 
+### Construction du fichier OCDS
+
 | Header        |                                                              |
 | ------------- | ------------------------------------------------------------ |
 | uri           | "github" pour les sample data, mais à mettre l'url des données dès qu'elles sont sur un portail |
