@@ -94,3 +94,21 @@ Champs disponibles :
 | contractPeriod.startDate         | **`date_de_signature`** au format YYYY-MM-DDThh:mm:ssZ       |
 | contractPeriod.endDate           | **`date_de_signature`** + nombre de mois ?                   |
 | Documents                        | Il y a-t-il des **documents** produits notifiants l'attribution du marché ? |
+
+### Ce qu'il reste à mapper
+
+| Autres données existantes |                                                     |
+| ------------------------- | --------------------------------------------------- |
+| mainProcurementCategory   | Travaux, fournitures, services, ..                  |
+|                           | lieu_principal_d_execution_des_services_ou_travaux  |
+|                           | code_postal_du_lieu_principal_d_execution           |
+|                           | procedure_aoo_pcn_mapa_mn                           |
+|                           | nature                                              |
+|                           | clause_d_insertion_sociale                          |
+|                           | clause_environnementale                             |
+|                           | date_de_l_aapc                                      |
+|                           | date_de_signature                                   |
+|                           | forme_du_prix_ferme_ferme_et_actualisable_revisable |
+|                           | duree_en_mois_de_la_1ere_periode                    |
+|                           | lot  (`items`?)                                     |
+|                           | services                                            |
