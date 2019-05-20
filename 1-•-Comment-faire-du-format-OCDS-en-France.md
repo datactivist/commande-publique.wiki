@@ -52,7 +52,7 @@ La phase d'attribution est définie par le standard OCDS par `Award`.
 | roles                 | buyer                                                        |
 
 
-> Pourquoi ne pas utiliser l'API Sirene pour insérer des informations sur l'identité et les coordonnées des acheteurs et des parties ? 
+> Pourquoi ne pas utiliser l'[API Sirene](https://api.insee.fr/catalogue/site/themes/wso2/subthemes/insee/pages/item-info.jag?name=Sirene&version=V3&provider=insee#!/Etablissement/findSiretByQ) pour insérer des informations sur l'identité et les coordonnées des acheteurs et des parties ? 
 Champs disponibles : 
 
 * "`denominationUniteLegale`": "string",
