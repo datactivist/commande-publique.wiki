@@ -15,3 +15,30 @@ The FR-field `procedure_aoo_pcn_mapa_mn` for "procedure" should be mapped agains
 In DECP, the buyer is identified by its SIRET code, composed of the SIREN code identifying the legal unit (business or association) plus an internal ranking number (NIC) to uniquely identify establishments and facilities.
 In OCDS, it is common to retrieve the URI of a party through the opencorporates database that only uses the SIREN code.
 Our current choice is to use the SIREN code for consistency but this leaves no proper place in the OCDS format to store the SIRET code. The name of the establishment can be stored in `contactPoint`, but what would be the appropriate field to store the establishment number itself?
+
+## Notes on mapping:
+
+* **SIREN / SIRET codes** :
+Discuss using `parties.additionalIdentifiers` to disclose full SIRET code.
+
+
+* `Nom_de_l_acheteur_ou_du_mandataire_en_cas_de_groupement`:
+Discuss what this field is used for (c.f. [legislation](https://framacalc.org/france-vs-ocds))
+
+--> This is used to display the legal name
+
+* `Procedure_aoo_pcn_mapa_mn` 
+Discuss publishing in `tender.procurementMethodDetails` (and mapping to `.procurementMethod`).
+
+
+* **Nature**
+May be a local extension for now, need to understand how important it is to have these values in the same field as they seem to describe different things. See [#784](https://github.com/open-contracting/standard/issues/784 ) and [#750](https://github.com/open-contracting/standard/issues/750).
+
+
+* `Annee_de_notification`
+Does this always match the year portion of `date_de_notification` ? If so recommend omitting this, otherwise local extension (see [#723](https://github.com/open-contracting/standard/issues/723)).
+
+
+* `Lieu_principal_d_execution_des_services_ou_travaux`
+Declare location extension
+Can `.countryName` always be populated with France? --> sure
