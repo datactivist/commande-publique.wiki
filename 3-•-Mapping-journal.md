@@ -21,24 +21,26 @@ Our current choice is to use the SIREN code for consistency but this leaves no p
 * **SIREN / SIRET codes** :
 Discuss using `parties.additionalIdentifiers` to disclose full SIRET code.
 
+> Type: `array[Identifier]`	 	 
+> Description: A list of additional / supplemental identifiers for the organization or participant, using the organization identifier guidance. This could be used to provide an internally used identifier for this organization in addition to the primary legal entity identifier.
+
 
 * `Nom_de_l_acheteur_ou_du_mandataire_en_cas_de_groupement`:
 Discuss what this field is used for (c.f. [legislation](https://framacalc.org/france-vs-ocds))
+--> _This is used to display the legal name_
 
---> This is used to display the legal name
-
-* `Procedure_aoo_pcn_mapa_mn` 
+* `Procedure_aoo_pcn_mapa_mn`
 Discuss publishing in `tender.procurementMethodDetails` (and mapping to `.procurementMethod`).
+--> _Absolutely. The mapping to `.procurementMethod` has been submitted to validation by the Legal procurement office. See [this issue #24](https://github.com/etalab/format-commande-publique/issues/24)_
 
-
-* **Nature**
+* **Nature**    
 May be a local extension for now, need to understand how important it is to have these values in the same field as they seem to describe different things. See [#784](https://github.com/open-contracting/standard/issues/784 ) and [#750](https://github.com/open-contracting/standard/issues/750).
 
 
-* `Annee_de_notification`
+* `Annee_de_notification`    
 Does this always match the year portion of `date_de_notification` ? If so recommend omitting this, otherwise local extension (see [#723](https://github.com/open-contracting/standard/issues/723)).
-
+--> _Ok. Makes sense._
 
 * `Lieu_principal_d_execution_des_services_ou_travaux`
 Declare location extension
-Can `.countryName` always be populated with France? --> sure
+Can `.countryName` always be populated with France? --> _sure._
